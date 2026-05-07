@@ -1,0 +1,201 @@
+year,category,ministry,capital,revenue,total
+2000,Control,Ministry of External Affairs,405.02,2220.7,2625.72
+2000,Human Capital,Ministry of Education (/MHRD),0.22,9896.76,9896.98
+2000,Human Capital,Ministry of Health & Family Welfare,349.78,6738.19,7087.969999999999
+2000,Infrastructure,Ministry of Railways,11000.0,34289.0,45289.0
+2000,Infrastructure,Ministry of Road Transport & Highways,4808.51,2405.39,7213.9
+2000,Primary Sector,Ministry of Agriculture & Farmers Welfare,221.27,7805.75,8027.02
+2000,Welfare,Ministry of Rural Development,100.0,9681.18,9781.18
+2000,Welfare,Ministry of Urban Affairs  (Urban Development),749.34,1440.59,2189.93
+2001,Control,Ministry of External Affairs,347.66,2535.73,2883.39
+2001,Human Capital,Ministry of Education (/MHRD),0.42,10128.01,10128.43
+2001,Human Capital,Ministry of Health & Family Welfare,565.35,7309.61,7874.96
+2001,Infrastructure,Ministry of Railways,10956.0,36251.0,47207.0
+2001,Infrastructure,Ministry of Road Transport & Highways,5393.54,5689.07,11082.61
+2001,Primary Sector,Ministry of Agriculture & Farmers Welfare,381.2,3586.83,3968.0299999999997
+2001,Welfare,Ministry of Rural Development,100.0,14686.83,14786.83
+2001,Welfare,Ministry of Urban Affairs  (Urban Development),911.15,1702.52,2613.67
+2002,Control,Ministry of External Affairs,418.2,2820.14,3238.3399999999997
+2002,Human Capital,Ministry of Education (/MHRD),0.01,12045.34,12045.35
+2002,Human Capital,Ministry of Health & Family Welfare,289.71,8546.12,8835.83
+2002,Infrastructure,Ministry of Railways,12430.0,38000.0,50430.0
+2002,Infrastructure,Ministry of Road Transport & Highways,6136.52,5776.62,11913.14
+2002,Primary Sector,Ministry of Agriculture & Farmers Welfare,316.96,4022.39,4339.349999999999
+2002,Welfare,Ministry of Rural Development,50.0,16144.55,16194.55
+2002,Welfare,Ministry of Urban Affairs  (Urban Development),832.64,2043.67,2876.31
+2003,Control,Ministry of External Affairs,371.01,3038.99,3410.0
+2003,Human Capital,Ministry of Education (/MHRD),0.01,12515.08,12515.09
+2003,Human Capital,Ministry of Health & Family Welfare,2.0,7618.08,7620.08
+2003,Infrastructure,Ministry of Railways,12918.0,39482.0,52400.0
+2003,Infrastructure,Ministry of Road Transport & Highways,4336.76,4599.33,8936.09
+2003,Primary Sector,Ministry of Agriculture & Farmers Welfare,283.2,4151.11,4434.3099999999995
+2003,Welfare,Ministry of Rural Development,10.0,14084.32,14094.32
+2003,Welfare,Ministry of Urban Affairs  (Urban Development),1867.01,1614.78,3481.79
+2004,Control,Ministry of External Affairs,376.63,3121.06,3497.69
+2004,Human Capital,Ministry of Education (/MHRD),0.01,13516.25,13516.26
+2004,Human Capital,Ministry of Health & Family Welfare,356.21,9669.01,10025.22
+2004,Infrastructure,Ministry of Railways,14498.0,42759.0,57257.0
+2004,Infrastructure,Ministry of Road Transport & Highways,7238.35,5376.15,12614.5
+2004,Primary Sector,Ministry of Agriculture & Farmers Welfare,245.14,5248.85,5493.990000000001
+2004,Welfare,Ministry of Rural Development,5.0,18195.87,18200.87
+2004,Welfare,Ministry of Urban Affairs  (Urban Development),1398.16,2342.86,3741.0200000000004
+2005,Control,Ministry of External Affairs,353.42,3574.58,3928.0
+2005,Human Capital,Ministry of Education (/MHRD),0.01,22268.13,22268.14
+2005,Human Capital,Ministry of Health & Family Welfare,27.0,10660.11,10687.11
+2005,Infrastructure,Ministry of Railways,15349.0,45574.0,60923.0
+2005,Infrastructure,Ministry of Road Transport & Highways,7576.39,7333.89,14910.28
+2005,Primary Sector,Ministry of Agriculture & Farmers Welfare,278.15,6964.37,7242.5199999999995
+2005,Welfare,Ministry of Rural Development,4.79,24499.94,24504.73
+2005,Welfare,Ministry of Urban Affairs  (Urban Development),1012.22,2167.83,3180.05
+2006,Control,Ministry of External Affairs,230.41,3464.64,3695.0499999999997
+2006,Human Capital,Ministry of Education (/MHRD),0.01,37713.92,37713.93
+2006,Human Capital,Ministry of Health & Family Welfare,477.68,14320.44,14798.12
+2006,Infrastructure,Ministry of Railways,23475.0,49047.0,72522.0
+2006,Infrastructure,Ministry of Road Transport & Highways,12238.6,12747.0,24985.6
+2006,Primary Sector,Ministry of Agriculture & Farmers Welfare,264.87,8159.43,8424.300000000001
+2006,Welfare,Ministry of Rural Development,0.0,46496.58,46496.58
+2006,Welfare,Ministry of Urban Affairs  (Urban Development),1420.28,2028.7,3448.98
+2007,Control,Ministry of External Affairs,759.22,3674.38,4433.6
+2007,Human Capital,Ministry of Education (/MHRD),1.0,42743.72,42744.72
+2007,Human Capital,Ministry of Health & Family Welfare,725.59,16834.51,17560.1
+2007,Infrastructure,Ministry of Railways,31000.0,54462.0,85462.0
+2007,Infrastructure,Ministry of Road Transport & Highways,13270.68,13116.2,26386.88
+2007,Primary Sector,Ministry of Agriculture & Farmers Welfare,314.1,8225.11,8539.210000000001
+2007,Welfare,Ministry of Rural Development,0.0,52413.38,52413.38
+2007,Welfare,Ministry of Urban Affairs  (Urban Development),2053.37,1997.55,4050.92
+2008,Control,Ministry of External Affairs,845.93,4216.07,5062.0
+2008,Human Capital,Ministry of Education (/MHRD),0.0,51519.87,51519.87
+2008,Human Capital,Ministry of Health & Family Welfare,933.68,19107.78,20041.46
+2008,Infrastructure,Ministry of Railways,37500.0,71839.0,109339.0
+2008,Infrastructure,Ministry of Road Transport & Highways,13768.5,14009.74,27778.239999999998
+2008,Primary Sector,Ministry of Agriculture & Farmers Welfare,295.25,14493.17,14788.42
+2008,Welfare,Ministry of Rural Development,0.5,62475.61,62476.11
+2008,Welfare,Ministry of Urban Affairs  (Urban Development),2401.69,1977.55,4379.24
+2009,Control,Ministry of External Affairs,525.0,5768.0,6293.0
+2009,Human Capital,Ministry of Education (/MHRD),750.0,56748.58,57498.58
+2009,Human Capital,Ministry of Health & Family Welfare,1703.0,22549.95,24252.95
+2009,Infrastructure,Ministry of Railways,40745.0,82915.35,123660.35
+2009,Infrastructure,Ministry of Road Transport & Highways,15851.62,16896.56,32748.18
+2009,Primary Sector,Ministry of Agriculture & Farmers Welfare,111.1,16702.39,16813.489999999998
+2009,Welfare,Ministry of Rural Development,1.25,118357.31,118358.56
+2009,Welfare,Ministry of Urban Affairs  (Urban Development),3031.79,2449.08,5480.87
+2010,Control,Ministry of External Affairs,753.4,5261.6,6015.0
+2010,Human Capital,Ministry of Education (/MHRD),0.0,47772.88,47772.88
+2010,Human Capital,Ministry of Health & Family Welfare,1223.51,25636.56,26860.07
+2010,Infrastructure,Ministry of Railways,41426.0,87000.0,128426.0
+2010,Infrastructure,Ministry of Road Transport & Highways,19834.76,16090.54,35925.3
+2010,Primary Sector,Ministry of Agriculture & Farmers Welfare,95.35,21139.27,21234.62
+2010,Welfare,Ministry of Rural Development,7.82,151129.74,151137.56
+2010,Welfare,Ministry of Urban Affairs  (Urban Development),5177.42,2513.14,7690.5599999999995
+2011,Control,Ministry of External Affairs,791.0,6315.0,7106.0
+2011,Human Capital,Ministry of Education (/MHRD),0.0,60088.58,60088.58
+2011,Human Capital,Ministry of Health & Family Welfare,2014.8,30446.0,32460.8
+2011,Infrastructure,Ministry of Railways,57630.0,98667.0,156297.0
+2011,Infrastructure,Ministry of Road Transport & Highways,21499.2,19241.31,40740.51
+2011,Primary Sector,Ministry of Agriculture & Farmers Welfare,88.94,24438.02,24526.96
+2011,Welfare,Ministry of Rural Development,0.0,149615.92,149615.92
+2011,Welfare,Ministry of Urban Affairs  (Urban Development),6068.66,2694.29,8762.95
+2012,Control,Ministry of External Affairs,2038.0,7623.97,9661.970000000001
+2012,Human Capital,Ministry of Education (/MHRD),0.0,70559.75,70559.75
+2012,Human Capital,Ministry of Health & Family Welfare,2323.11,34442.2,36765.31
+2012,Infrastructure,Ministry of Railways,50388.0,117914.0,168302.0
+2012,Infrastructure,Ministry of Road Transport & Highways,24650.99,22495.36,47146.350000000006
+2012,Primary Sector,Ministry of Agriculture & Farmers Welfare,86.25,28197.34,28283.59
+2012,Welfare,Ministry of Rural Development,0.0,133131.22,133131.22
+2012,Welfare,Ministry of Urban Affairs  (Urban Development),6912.19,2997.07,9909.26
+2013,Control,Ministry of External Affairs,1768.5,9950.5,11719.0
+2013,Human Capital,Ministry of Education (/MHRD),0.0,103880.0,103880.0
+2013,Human Capital,Ministry of Health & Family Welfare,24.4,37039.87,37064.270000000004
+2013,Infrastructure,Ministry of Railways,53782.0,139473.0,193255.0
+2013,Infrastructure,Ministry of Road Transport & Highways,32274.15,16592.08,48866.23
+2013,Primary Sector,Ministry of Agriculture & Farmers Welfare,85.9,30137.98,30223.88
+2013,Welfare,Ministry of Rural Development,0.0,119077.7,119077.7
+2013,Welfare,Ministry of Urban Affairs  (Urban Development),7531.42,3056.29,10587.71
+2014,Control,Ministry of External Affairs,3466.01,11264.38,14730.39
+2014,Human Capital,Ministry of Education (/MHRD),0.0,110351.0,110351.0
+2014,Human Capital,Ministry of Health & Family Welfare,103.1,40453.02,40556.119999999995
+2014,Infrastructure,Ministry of Railways,58718.0,153352.0,212070.0
+2014,Infrastructure,Ministry of Road Transport & Highways,37492.27,19603.37,57095.64
+2014,Primary Sector,Ministry of Agriculture & Farmers Welfare,69.37,31473.58,31542.95
+2014,Welfare,Ministry of Rural Development,0.0,125505.96,125505.96
+2014,Welfare,Ministry of Urban Affairs  (Urban Development),9767.67,10488.07,20255.739999999998
+2015,Control,Ministry of External Affairs,3740.8,11344.2,15085.0
+2015,Human Capital,Ministry of Education (/MHRD),0.0,96649.76,96649.76
+2015,Human Capital,Ministry of Health & Family Welfare,917.35,33866.49,34783.84
+2015,Infrastructure,Ministry of Railways,93520.0,157874.0,251394.0
+2015,Infrastructure,Ministry of Road Transport & Highways,62518.74,16560.0,79078.73999999999
+2015,Primary Sector,Ministry of Agriculture & Farmers Welfare,60.93,25399.58,25460.510000000002
+2015,Welfare,Ministry of Rural Development,0.0,115685.08,115685.08
+2015,Welfare,Ministry of Urban Affairs  (Urban Development),10068.82,9363.95,19432.77
+2016,Control,Ministry of External Affairs,2983.0,11679.66,14662.66
+2016,Human Capital,Ministry of Education (/MHRD),0.0,92666.65,92666.65
+2016,Human Capital,Ministry of Health & Family Welfare,1757.86,40044.51,41802.37
+2016,Infrastructure,Ministry of Railways,109934.0,160469.0,270403.0
+2016,Infrastructure,Ministry of Road Transport & Highways,54717.0,52859.0,107576.0
+2016,Primary Sector,Ministry of Agriculture & Farmers Welfare,66.92,44968.28,45035.2
+2016,Welfare,Ministry of Rural Development,0.0,140249.16,140249.16
+2016,Welfare,Ministry of Urban Affairs  (Urban Development),11502.42,15286.44,26788.86
+2017,Control,Ministry of External Affairs,2150.26,12648.29,14798.550000000001
+2017,Human Capital,Ministry of Education (/MHRD),250.0,100538.75,100788.75
+2017,Human Capital,Ministry of Health & Family Welfare,3508.81,48533.65,52042.46
+2017,Infrastructure,Ministry of Railways,194341.46,236619.41,430960.87
+2017,Infrastructure,Ministry of Road Transport & Highways,100465.66,19903.48,120369.14
+2017,Primary Sector,Ministry of Agriculture & Farmers Welfare,122.95,62253.05,62376.0
+2017,Welfare,Ministry of Rural Development,5.25,172746.99,172752.24
+2017,Welfare,Ministry of Urban Affairs  (Urban Development),19332.81,23850.89,43183.7
+2018,Control,Ministry of External Affairs,1636.5,13374.5,15011.0
+2018,Human Capital,Ministry of Education (/MHRD),2752.0,129294.38,132046.38
+2018,Human Capital,Ministry of Health & Family Welfare,2720.4,77565.45,80285.84999999999
+2018,Infrastructure,Ministry of Railways,193270.77,253899.01,447169.78
+2018,Infrastructure,Ministry of Road Transport & Highways,118170.5,23157.1,141327.6
+2018,Primary Sector,Ministry of Agriculture & Farmers Welfare,157.59,57922.41,58080.0
+2018,Welfare,Ministry of Rural Development,5.25,185904.57,185909.82
+2018,Welfare,Ministry of Urban Affairs  (Urban Development),16415.85,25598.15,42014.0
+2019,Control,Ministry of External Affairs,1317.55,16511.23,17828.78
+2019,Human Capital,Ministry of Education (/MHRD),2120.0,149644.6,151764.6
+2019,Human Capital,Ministry of Health & Family Welfare,2890.2,93519.9,96410.09999999999
+2019,Infrastructure,Ministry of Railways,227430.55,272709.68,500140.23
+2019,Infrastructure,Ministry of Road Transport & Highways,142829.16,21619.82,164448.98
+2019,Primary Sector,Ministry of Agriculture & Farmers Welfare,34.7,138469.27,138503.97
+2019,Welfare,Ministry of Rural Development,100.0,193997.58,194097.58
+2019,Welfare,Ministry of Urban Affairs  (Urban Development),19544.34,35513.1,55057.44
+2020,Control,Ministry of External Affairs,1332.28,16014.43,17346.71
+2020,Human Capital,Ministry of Education (/MHRD),2227.0,158119.19,160346.19
+2020,Human Capital,Ministry of Health & Family Welfare,3586.99,104590.24,108177.23000000001
+2020,Infrastructure,Ministry of Railways,237629.42,283978.64,521608.06000000006
+2020,Infrastructure,Ministry of Road Transport & Highways,160481.61,19686.29,180167.9
+2020,Primary Sector,Ministry of Agriculture & Farmers Welfare,50.32,142712.03,142762.35
+2020,Welfare,Ministry of Rural Development,100.0,198026.19,198126.19
+2020,Welfare,Ministry of Urban Affairs  (Urban Development),21149.02,36637.2,57786.22
+2021,Control,Ministry of External Affairs,1490.75,16663.98,18154.73
+2021,Human Capital,Ministry of Education (/MHRD),25.5,168998.81,169024.31
+2021,Human Capital,Ministry of Health & Family Welfare,4355.61,117434.54,121790.15
+2021,Infrastructure,Ministry of Railways,304928.96,276452.65,581381.6100000001
+2021,Infrastructure,Ministry of Road Transport & Highways,207850.29,19668.06,227518.35
+2021,Primary Sector,Ministry of Agriculture & Farmers Welfare,56.0,131475.19,131531.19
+2021,Welfare,Ministry of Rural Development,0.0,236189.5,236189.5
+2021,Welfare,Ministry of Urban Affairs  (Urban Development),25759.02,36991.99,62751.009999999995
+2022,Control,Ministry of External Affairs,1416.23,15838.77,17255.0
+2022,Human Capital,Ministry of Education (/MHRD),18.01,166609.71,166627.72
+2022,Human Capital,Ministry of Health & Family Welfare,5632.57,111026.06,116658.63
+2022,Infrastructure,Ministry of Railways,329187.7,303552.14,632739.8400000001
+2022,Infrastructure,Ministry of Road Transport & Highways,369176.14,22584.19,391760.33
+2022,Primary Sector,Ministry of Agriculture & Farmers Welfare,39.25,132474.37,132513.62
+2022,Welfare,Ministry of Rural Development,0.0,250203.63,250203.63
+2022,Welfare,Ministry of Urban Affairs  (Urban Development),27341.02,49377.45,76718.47
+2023,Control,Ministry of External Affairs,1520.21,16534.79,18055.0
+2023,Human Capital,Ministry of Education (/MHRD),13.07,154886.4,154899.47
+2023,Human Capital,Ministry of Health & Family Welfare,5301.14,102361.66,107662.8
+2023,Infrastructure,Ministry of Railways,440629.07,331000.52,771629.5900000001
+2023,Infrastructure,Ministry of Road Transport & Highways,321298.78,23528.23,344827.01
+2023,Primary Sector,Ministry of Agriculture & Farmers Welfare,52.83,124982.96,125035.79000000001
+2023,Welfare,Ministry of Rural Development,4.78,238959.45,238964.23
+2023,Welfare,Ministry of Urban Affairs  (Urban Development),29606.28,50592.32,80198.6
+2024,Control,Ministry of External Affairs,6050.58,20479.5,26530.08
+2024,Human Capital,Ministry of Education (/MHRD),11.82,191183.54,191195.36000000002
+2024,Human Capital,Ministry of Health & Family Welfare,3613.15,109239.94,112853.09
+2024,Infrastructure,Ministry of Railways,439323.54,350495.01,789818.55
+2024,Infrastructure,Ministry of Road Transport & Highways,339657.3,17390.7,357048.0
+2024,Primary Sector,Ministry of Agriculture & Farmers Welfare,102.14,237120.72,237222.86000000002
+2024,Welfare,Ministry of Rural Development,5.15,287709.28,287714.43000000005
+2024,Welfare,Ministry of Urban Affairs  (Urban Development),31992.78,54107.3,86100.08
